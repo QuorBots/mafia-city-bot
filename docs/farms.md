@@ -20,7 +20,7 @@ Keep a raid farm outside your main's clan, with no truce, and attack it with you
 
 ## As many farms as you like
 
-A key has no account limit. Give each farm its own MuMu emulator, set up one, then **Copy setup to...** the others, and QuorBots plays them one after another, day and night. [Running several accounts](https://quorbots.com/guides/run-multiple-accounts/) and [the setup](setup.md) have every step.
+A key has no account limit. Give each farm its own emulator, set up one, then **Copy setup to...** the others, and QuorBots plays them one after another, day and night. [Running several accounts](https://quorbots.com/guides/run-multiple-accounts/) and [the setup](setup.md) have every step.
 
 ---
 

@@ -10,15 +10,15 @@ Yes, slowly. Rob Banks sends a crew to gather a Bank's gold on the world map and
 
 ## How do I set up the Mafia City bot on my PC?
 
-Install MuMu Player and QuorBots, and start the free trial. QuorBots' Install page makes a MuMu instance and puts Mafia City: War of Underworld on it. Sign in to your account there once, add the account in QuorBots, tick the actions you want and press Start. [The setup section](setup.md) has every step.
+Install MuMu Player (or LDPlayer) and QuorBots, and start the free trial. QuorBots' Install page makes an emulator and puts Mafia City: War of Underworld on it. Sign in to your account there once, add the account in QuorBots, tick the actions you want and press Start. [The setup section](setup.md) has every step.
 
 ## Is QuorBots a Discord bot?
 
-No. A Discord bot for Mafia City posts reminders, gift codes and calculators in a Discord server. QuorBots plays Mafia City itself, in MuMu Player on your Windows PC, one account after another.
+No. A Discord bot for Mafia City posts reminders, gift codes and calculators in a Discord server. QuorBots plays Mafia City itself, in MuMu Player or LDPlayer on your Windows PC, one account after another.
 
 ## Does it work with BlueStacks, LDPlayer or on a Mac?
 
-No. QuorBots runs on a Windows 10 or 11 PC (64-bit) and plays in MuMu Player, the free Android emulator. It makes and sizes the MuMu instances for you, so there are no emulator settings to learn.
+LDPlayer, yes; BlueStacks and a Mac, no. QuorBots runs on a Windows 10 or 11 PC (64-bit) and plays in MuMu Player or LDPlayer 14, both free Android emulators: pick one at the top of QuorBots' Settings page, and every account plays in that one. It makes and sizes the instances for you, so there are no emulator settings to learn. Other emulators are not supported.
 
 ## Will it spend my gold?
 

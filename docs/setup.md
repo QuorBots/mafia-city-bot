@@ -2,7 +2,7 @@
 
 ## Sign in once
 
-Open each emulator in MuMu Player, start Mafia City and sign in. The first time, the game downloads several hundred MB of its own data: let that finish once on each emulator.
+Open each emulator in MuMu Player or LDPlayer, start Mafia City and sign in. The first time, the game downloads several hundred MB of its own data: let that finish once on each emulator.
 
 ## Add the account and pick its jobs
 

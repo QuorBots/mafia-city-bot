@@ -30,6 +30,7 @@ Tick the ones you want on each account. QuorBots works through them, then moves 
 | **Leader Talents** | Spends the Leader's unspent Skill Points: each tree's open nodes from top to bottom, in the order you choose. Reset Points is never pressed. |  |
 | **Equipment** | Once a day, wears the best piece you own in each equipment slot and engraves your own emblems into empty slots; augments with Augmentation Cards you own only where you tick it. Never spends gold. |  |
 | **Daily Claims** | Makes the free claims on the Daily page: task chests, the Greeting Gift, main tasks, the Casino's free spin, Family Club projects and more. | Yes |
+| **Events** | Takes the Event Center's free claims, event by event: each ticked event's Collect and Claim All while it runs. Never a price, a pack or a purchase. |  |
 | **Growth Quest** | Once a day, picks Growth Quest's two +20% Point Boost slots: the earliest themes you tick that haven't passed yet. Never spends gold. |  |
 | **Claim Mail** | Opens your mail and collects the rewards waiting in it, including event rewards. |  |
 | **Open Items** | Opens the boxes, chests and keys on the Items page, a tick per kind, each whole stack at once, and says what came out. All off until you tick them. Never spends gold. |  |
@@ -56,7 +57,7 @@ Tick the ones you want on each account. QuorBots works through them, then moves 
 ## Get started
 
 1. Download QuorBots from [quorbots.com/download](https://quorbots.com/download/), for Windows 10 or 11 (64-bit). It is free to try: every action for 3 days, then the free version for good, with no key and no card.
-2. Install MuMu Player, the free Android emulator, from QuorBots' Install page, which makes your emulators and puts Mafia City on each.
+2. Install MuMu Player, the free Android emulator, from QuorBots' Install page, which makes your emulators and puts Mafia City on each. Using LDPlayer 14 instead? Pick it at the top of QuorBots' Settings page first; the Install page works the same.
 3. Sign in to Mafia City once in each emulator.
 4. On QuorBots' Accounts page, add each of your accounts, tick the actions you want in its Editor, and press Start.
 
